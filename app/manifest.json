@@ -1,0 +1,34 @@
+{
+  "id": "io.github.imk52854-dot.novel-memory-tree",
+  "name": {
+    "zh": "小说记忆树工坊",
+    "en": "Novel Memory Tree"
+  },
+  "description": {
+    "zh": "按次省钱、全手动单次大思考的小说自进化记忆树：主干锁死修剪、举一反三(2+2)枝芽、全文排查、酒馆式世界书与高权重外部参考库。",
+    "en": "Per-request cost-saving novel writing memory tree with locked canon trunk, one-click deep reflection, lorebook, and high-weight reference library."
+  },
+  "version": "1.0.1",
+  "entry": "index.html",
+  "icon": {
+    "path": "icon.png",
+    "sha256": "b9215cc433d94a7ab282cdce38e9e6b1a58eedf7dad3b064b1370294d5574106"
+  },
+  "permissions": [
+    "ai.chat",
+    "file.load",
+    "file.save",
+    "storage.get",
+    "storage.set"
+  ],
+  "optionalPermissions": [
+    "file.export"
+  ],
+  "releaseNotes": {
+    "zh": "界面全面升级为 Cherry Studio 纯白清爽浅色风格（支持一键切换浅/深色），重构卡片层次与浮动写作输入框，保留全部按次省钱单次大思考与记忆树功能。",
+    "en": "Redesigned UI to match Cherry Studio's crisp white light theme with light/dark toggle, refined cards, and floating composer."
+  },
+  "update": {
+    "url": "https://imk52854-dot.github.io/novel-memory-tree/manifest.json"
+  }
+}
